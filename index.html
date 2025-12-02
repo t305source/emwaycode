@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cari Item Emway</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="topcard">
+      <img src="logo.png" alt="TOYSKINBDOM" style="height:30px; background:orange; border:none; border-radius:5px;">
+      <h1>Cari Item Emway</h1>
+      <p class="muted">Masukan <strong>Code Item Emway</strong>
+    </header>
+
+    <section id="loaderPanel" class="panel centered hidden">
+      <div class="spinner" id="spinner"></div>
+      <div class="loader-text" id="loaderText">Mencari master.csv dan mengimpor...</div>
+    </section>
+
+    <section id="appPanel" class="panel hidden">
+      <form id="lookupForm" autocomplete="off" onsubmit="return false;">
+        <label class="field">
+          <span>Input Disini 👇🏿</span>
+          <input id="inputCode" type="text" placeholder="Masukkan code lalu tekan Enter" />
+        </label>
+        
+        <div id="lookupLoading" class="lookup-loading hidden">Mencari...</div>
+
+        <div class="results neumorphic">
+          <div class="row">
+            <label>Code</label>
+            <textarea readonly id="resCode"></textarea>
+          </div>
+          <div class="row">
+            <label>Article</label>
+            <textarea readonly id="resArticle"></textarea>
+          </div>
+          <div class="row">
+            <label>Description</label>
+            <textarea readonly id="resDesc" rows="2"></textarea>
+          </div>
+          <div class="row">
+            <label>Price</label>
+            <textarea readonly id="resPrice"></textarea>
+          </div>
+          <div class="row">
+            <label>Department</label>
+            <textarea readonly id="resDept"></textarea>
+          </div>
+        </div>
+  
+          
+       <div class="controls" style="margin-top:10px; display:flex; gap:10px; justify-content:flex-end;">
+           <button id="btnShareWA" class="btn neumorphic">Share WA</button>
+           <button id="btnRefresh" class="btn neumorphic" style="background:#ffe0e0;">Refresh Master</button>
+          <button id="btnFinish" class="btn neumorphic">Cari Lagi</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- alerts container -->
+    <div id="alerts" class="alerts"></div>
+  </main>
+  
+    <!-- Footer Running Text -->
+    <footer class="footer-run">
+      <div id="runWrapper">
+    <div id="runText">
+      <b>NOTE : </b>Input Kode yang ada di Item EMWAY lalu tekan <b>ENTER</b>. Jika hasil muncul, maka <b>ARTICLE</b> akan langsung <b><i>DI SALIN</i></b>. || <i style="padding-bottom:30px;color:red;">Harap Perhatikan Deskripsi Saat Hasil Muncul.</i> || <i style="padding-bottom:30px;color:red;"> Pastikan Article Sesuai dengan ITEM !!! </i> || Sistem otomatis mengimpor. Master EMWAY saat load. || ©2025 Search EMWAY Code || <i>by mrpou30</i> 
+    </i>
+  </div>
+</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
